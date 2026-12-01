@@ -1,13 +1,13 @@
 {
   "version": "V11.0_INSTITUTIONAL_AUTOPILOT",
   "cursor": 2,
-  "last_batch_ts": 1796045016.744486,
+  "last_batch_ts": 1796098373.3841424,
   "contexts": {
     "USD/CHF": {
       "pair": "USD/CHF",
-      "updated_at": "2026-11-30T02:39:55.038356+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 0.83715,
+      "updated_at": "2026-12-01T04:10:37.311387+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 0.84078,
       "macro_direction": "🟢 COMPRA USD/CHF",
       "macro_score": 91.0,
       "quality": 91.0,
@@ -15,9 +15,9 @@
       "w1": {
         "bias": "ALTISTA",
         "score": 100.0,
-        "ema20": 0.8228391823819909,
-        "ema50": 0.8112349484009262,
-        "last": 0.83607,
+        "ema20": 0.822854420477229,
+        "ema50": 0.8112412229107302,
+        "last": 0.83623,
         "ema_bias": "ALTISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -78,16 +78,16 @@
               0.81288
             ]
           ],
-          "atr": 0.01189857142857141
+          "atr": 0.011902142857142837
         },
         "reason": "preço acima da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para cima · estrutura HH/HL · TENDÊNCIA ALTISTA"
       },
       "d1": {
         "bias": "NEUTRO",
         "score": 40.0,
-        "ema20": 0.8351102962757514,
-        "ema50": 0.8307637044209628,
-        "last": 0.83607,
+        "ema20": 0.8352169347256798,
+        "ema50": 0.8309780696998844,
+        "last": 0.83623,
         "ema_bias": "NEUTRO",
         "confirmation": "NEUTRA",
         "structure": {
@@ -260,6 +260,10 @@
             [
               "2026-11-23 00:00:00+00:00",
               0.84408
+            ],
+            [
+              "2026-11-27 00:00:00+00:00",
+              0.8374
             ]
           ],
           "lows": [
@@ -452,86 +456,51 @@
               0.82864
             ]
           ],
-          "atr": 0.004366428571428557
+          "atr": 0.004333571428571421
         },
         "reason": "preço acima da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "levels": {
-        "PDH": 0.83683,
-        "PDL": 0.83545,
+        "PDH": 0.83688,
+        "PDL": 0.83554,
         "PWH": 0.84408,
         "PWL": 0.82864,
         "PMH": 0.83953,
         "PML": 0.81906,
         "EQH": 0.84426,
         "EQL": 0.82874,
-        "Asia High": 0.83803,
-        "Asia Low": 0.83683
+        "Asia High": 0.84178,
+        "Asia Low": 0.84059
       },
       "premium_discount": {
         "zone": "PRÊMIO",
-        "position": 55.116580310880195,
+        "position": 78.62694300518083,
         "equilibrium": 0.83636,
         "inside_range": true,
         "expansion_pct": 0.0
       },
       "bsl": [
         "Asia High",
-        0.83803
+        0.84178
       ],
       "ssl": [
         "Asia Low",
-        0.83683
+        0.84059
       ],
-      "latest_sweep": {
-        "level": "Asia Low",
-        "type": "SWEEP SSL",
-        "datetime": "2026-11-30 00:15:00+00:00",
-        "price": 0.83683,
-        "high": 0.83709,
-        "low": 0.83676,
-        "close": 0.83705,
-        "excess_abs": 7.00000000000145e-05,
-        "rejection": "fechou de volta acima do nível"
-      },
+      "latest_sweep": null,
       "killzone": {
-        "now_ny": "2026-11-29 21:42:10.540992-05:00",
+        "now_ny": "2026-11-30 23:12:52.767549-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -581,6 +550,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -590,15 +584,15 @@
         "consistency": 69.23076923076923,
         "recent_label": "CONTRA",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": true,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -624,7 +618,7 @@
         "quality": 91.0
       },
       "readiness": {
-        "score": 60.0,
+        "score": 52.0,
         "grade": "WAIT",
         "action": "🔴 NÃO FORÇAR ENTRADA",
         "checks": [
@@ -666,9 +660,9 @@
           },
           {
             "name": "Sweep coerente",
-            "ok": true,
+            "ok": false,
             "weight": 8.0,
-            "detail": "SWEEP SSL"
+            "detail": "Sem sweep recente"
           },
           {
             "name": "Killzone ativa",
@@ -680,38 +674,38 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
         "hard_conflict": true
       },
       "readiness_grade": "WAIT",
-      "readiness_score": 60.0,
-      "event_risk": "ELEVADO",
+      "readiness_score": 52.0,
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.004366428571428557,
-        "today_range": 0.0024900000000001032,
-        "used_pct": 57.02601014232221,
-        "state": "🟢 ESPAÇO DISPONÍVEL",
+        "adr": 0.004333571428571421,
+        "today_range": 0.005909999999999971,
+        "used_pct": 136.37712213614594,
+        "state": "🔴 RANGE EXTREMO",
         "length": 14
       },
-      "adr_used_pct": 57.02601014232221,
+      "adr_used_pct": 136.37712213614594,
       "intraday_opens": {
         "available": true,
-        "current": 0.83715,
-        "day_open": 0.83599,
-        "week_open": 0.83985,
+        "current": 0.84078,
+        "day_open": 0.83722,
+        "week_open": 0.83722,
         "above_day_open": true,
-        "above_week_open": false
+        "above_week_open": true
       },
       "autopilot_v107": true
     },
     "NZD/USD": {
       "pair": "NZD/USD",
-      "updated_at": "2026-11-30T02:40:55.726377+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 0.54592,
+      "updated_at": "2026-12-01T04:11:37.844284+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 0.54391,
       "macro_direction": "🔴 VENDA NZD/USD",
       "macro_score": 91.0,
       "quality": 91.0,
@@ -719,9 +713,9 @@
       "w1": {
         "bias": "BAIXISTA",
         "score": 0.0,
-        "ema20": 0.5649329114554628,
-        "ema50": 0.5734473169303999,
-        "last": 0.54643,
+        "ema20": 0.5649500543126056,
+        "ema50": 0.5734543757539292,
+        "last": 0.54661,
         "ema_bias": "BAIXISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -766,16 +760,16 @@
               0.5566
             ]
           ],
-          "atr": 0.010094285714285747
+          "atr": 0.010318571428571455
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "d1": {
         "bias": "BAIXISTA",
         "score": 0.0,
-        "ema20": 0.5505045763607054,
-        "ema50": 0.5570419935681441,
-        "last": 0.54643,
+        "ema20": 0.5501336643263525,
+        "ema50": 0.5566328990355057,
+        "last": 0.54661,
         "ema_bias": "BAIXISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -956,6 +950,10 @@
             [
               "2026-11-19 00:00:00+00:00",
               0.55336
+            ],
+            [
+              "2026-11-27 00:00:00+00:00",
+              0.55045
             ]
           ],
           "lows": [
@@ -1136,86 +1134,61 @@
               0.54338
             ]
           ],
-          "atr": 0.0037957142857142833
+          "atr": 0.003455000000000002
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "levels": {
-        "PDH": 0.54671,
-        "PDL": 0.54631,
+        "PDH": 0.54927,
+        "PDL": 0.54573,
         "PWH": 0.55045,
         "PWL": 0.54338,
         "PMH": 0.57111,
         "PML": 0.5566,
         "EQH": 0.5658,
         "EQL": 0.558305,
-        "Asia High": 0.54608,
-        "Asia Low": 0.5446
+        "Asia High": 0.54407,
+        "Asia Low": 0.54273
       },
       "premium_discount": {
         "zone": "DESCONTO",
-        "position": 35.92644978783564,
+        "position": 7.496463932107905,
         "equilibrium": 0.546915,
         "inside_range": true,
         "expansion_pct": 0.0
       },
       "bsl": [
         "Asia High",
-        0.54608
+        0.54407
       ],
       "ssl": [
-        "Asia Low",
-        0.5446
+        "PWL",
+        0.54338
       ],
       "latest_sweep": {
-        "level": "Asia High",
-        "type": "SWEEP BSL",
-        "datetime": "2026-11-30 00:45:00+00:00",
-        "price": 0.54608,
-        "high": 0.54619,
-        "low": 0.5454,
-        "close": 0.54603,
-        "excess_abs": 0.00010999999999994348,
-        "rejection": "fechou de volta abaixo do nível"
+        "level": "PWL",
+        "type": "SWEEP SSL",
+        "datetime": "2026-12-01 01:45:00+00:00",
+        "price": 0.54338,
+        "high": 0.54358,
+        "low": 0.54337,
+        "close": 0.54351,
+        "excess_abs": 9.99999999995449e-06,
+        "rejection": "fechou de volta acima do nível"
       },
       "killzone": {
-        "now_ny": "2026-11-29 21:42:10.147785-05:00",
+        "now_ny": "2026-11-30 23:12:52.090102-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -1265,6 +1238,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -1274,15 +1272,15 @@
         "consistency": 69.23076923076923,
         "recent_label": "CONTRA",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": true,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -1308,7 +1306,7 @@
         "quality": 91.0
       },
       "readiness": {
-        "score": 77.0,
+        "score": 69.0,
         "grade": "B",
         "action": "🟡 AGUARDAR MELHOR TIMING / CONFIRMAÇÃO",
         "checks": [
@@ -1350,9 +1348,9 @@
           },
           {
             "name": "Sweep coerente",
-            "ok": true,
+            "ok": false,
             "weight": 8.0,
-            "detail": "SWEEP BSL"
+            "detail": "SWEEP SSL"
           },
           {
             "name": "Killzone ativa",
@@ -1364,28 +1362,28 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
-        "hard_conflict": false
+        "hard_conflict": true
       },
       "readiness_grade": "B",
-      "readiness_score": 77.0,
-      "event_risk": "ELEVADO",
+      "readiness_score": 69.0,
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.0037957142857142833,
-        "today_range": 0.004670000000000063,
-        "used_pct": 123.03349642454069,
+        "adr": 0.003455000000000002,
+        "today_range": 0.0043799999999999395,
+        "used_pct": 126.77279305354377,
         "state": "🔴 RANGE EXTREMO",
         "length": 14
       },
-      "adr_used_pct": 123.03349642454069,
+      "adr_used_pct": 126.77279305354377,
       "intraday_opens": {
         "available": true,
-        "current": 0.54592,
-        "day_open": 0.54662,
-        "week_open": 0.54701,
+        "current": 0.54391,
+        "day_open": 0.54534,
+        "week_open": 0.54534,
         "above_day_open": false,
         "above_week_open": false
       },
@@ -1393,9 +1391,9 @@
     },
     "USD/JPY": {
       "pair": "USD/JPY",
-      "updated_at": "2026-11-30T02:40:01.899238+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 159.40771,
+      "updated_at": "2026-12-01T04:10:43.543977+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 159.6839,
       "macro_direction": "🟢 COMPRA USD/JPY",
       "macro_score": 90.0,
       "quality": 84.0,
@@ -1403,9 +1401,9 @@
       "w1": {
         "bias": "ALTISTA",
         "score": 100.0,
-        "ema20": 158.58348165594043,
-        "ema50": 158.5441242747464,
-        "last": 159.55501,
+        "ema20": 158.58591117974996,
+        "ema50": 158.54512466690326,
+        "last": 159.58052,
         "ema_bias": "ALTISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -1470,16 +1468,16 @@
               156.06874
             ]
           ],
-          "atr": 2.4310799999999984
+          "atr": 2.434777142857141
         },
         "reason": "preço acima da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para cima · estrutura HH/HL · TENDÊNCIA ALTISTA"
       },
       "d1": {
         "bias": "NEUTRO",
         "score": 60.0,
-        "ema20": 159.0752813112496,
-        "ema50": 158.62810596045813,
-        "last": 159.55501,
+        "ema20": 159.12339928160674,
+        "ema50": 158.6654542924615,
+        "last": 159.58052,
         "ema_bias": "ALTISTA",
         "confirmation": "NEUTRA",
         "structure": {
@@ -1880,86 +1878,61 @@
               158.41798
             ]
           ],
-          "atr": 0.6730750000000013
+          "atr": 0.6240707142857137
         },
         "reason": "preço acima da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para cima · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "levels": {
-        "PDH": 159.61818,
-        "PDL": 159.46368,
+        "PDH": 159.63831,
+        "PDL": 159.43205,
         "PWH": 159.59595,
         "PWL": 158.42671,
         "PMH": 158.96242,
         "PML": 156.06874,
-        "EQH": 158.55273,
+        "EQH": 158.99583,
         "EQL": 157.65565,
-        "Asia High": 159.52587,
-        "Asia Low": 159.3909
+        "Asia High": 159.72649,
+        "Asia Low": 159.56553
       },
       "premium_discount": {
-        "zone": "PRÊMIO",
-        "position": 83.9006534158955,
+        "zone": "ACIMA DO RANGE",
+        "position": 107.52198008963158,
         "equilibrium": 159.01133,
-        "inside_range": true,
-        "expansion_pct": 0.0
+        "inside_range": false,
+        "expansion_pct": 7.521980089631583
       },
       "bsl": [
         "Asia High",
-        159.52587
+        159.72649
       ],
       "ssl": [
         "Asia Low",
-        159.3909
+        159.56553
       ],
       "latest_sweep": {
-        "level": "PDL",
-        "type": "SWEEP SSL",
-        "datetime": "2026-11-30 01:45:00+00:00",
-        "price": 159.46368,
-        "high": 159.52239,
-        "low": 159.42434,
-        "close": 159.50017,
-        "excess_abs": 0.03934000000000992,
-        "rejection": "fechou de volta acima do nível"
+        "level": "PDH",
+        "type": "SWEEP BSL",
+        "datetime": "2026-12-01 02:00:00+00:00",
+        "price": 159.63831,
+        "high": 159.65487,
+        "low": 159.59689,
+        "close": 159.62429,
+        "excess_abs": 0.016559999999998354,
+        "rejection": "fechou de volta abaixo do nível"
       },
       "killzone": {
-        "now_ny": "2026-11-29 21:42:10.365472-05:00",
+        "now_ny": "2026-11-30 23:12:52.452784-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -2009,6 +1982,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -2018,15 +2016,15 @@
         "consistency": 69.23076923076923,
         "recent_label": "CONTRA",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": true,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -2052,7 +2050,7 @@
         "quality": 84.0
       },
       "readiness": {
-        "score": 60.0,
+        "score": 52.0,
         "grade": "WAIT",
         "action": "🔴 NÃO FORÇAR ENTRADA",
         "checks": [
@@ -2090,13 +2088,13 @@
             "name": "Localização eficiente",
             "ok": false,
             "weight": 10.0,
-            "detail": "PRÊMIO"
+            "detail": "ACIMA DO RANGE"
           },
           {
             "name": "Sweep coerente",
-            "ok": true,
+            "ok": false,
             "weight": 8.0,
-            "detail": "SWEEP SSL"
+            "detail": "SWEEP BSL"
           },
           {
             "name": "Killzone ativa",
@@ -2108,38 +2106,38 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
         "hard_conflict": true
       },
       "readiness_grade": "WAIT",
-      "readiness_score": 60.0,
-      "event_risk": "ELEVADO",
+      "readiness_score": 52.0,
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.6730750000000013,
-        "today_range": 0.3187200000000132,
-        "used_pct": 47.352821008061895,
+        "adr": 0.6240707142857137,
+        "today_range": 0.32269999999999754,
+        "used_pct": 51.708883723112535,
         "state": "🟢 ESPAÇO DISPONÍVEL",
         "length": 14
       },
-      "adr_used_pct": 47.352821008061895,
+      "adr_used_pct": 51.708883723112535,
       "intraday_opens": {
         "available": true,
-        "current": 159.40771,
-        "day_open": 159.55831,
-        "week_open": 158.99273,
-        "above_day_open": false,
+        "current": 159.6839,
+        "day_open": 159.49215,
+        "week_open": 159.49215,
+        "above_day_open": true,
         "above_week_open": true
       },
       "autopilot_v107": true
     },
     "EUR/USD": {
       "pair": "EUR/USD",
-      "updated_at": "2026-11-30T02:39:58.446992+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 1.09194,
+      "updated_at": "2026-12-01T04:10:40.531477+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 1.08963,
       "macro_direction": "🔴 VENDA EUR/USD",
       "macro_score": 89.0,
       "quality": 70.0,
@@ -2147,9 +2145,9 @@
       "w1": {
         "bias": "BAIXISTA",
         "score": 20.0,
-        "ema20": 1.124675154118936,
-        "ema50": 1.141867000144743,
-        "last": 1.09433,
+        "ema20": 1.1246303922141738,
+        "ema50": 1.141848568772194,
+        "last": 1.09386,
         "ema_bias": "BAIXISTA",
         "confirmation": "PARCIAL · MÉDIAS SEM ESTRUTURA LIMPA",
         "structure": {
@@ -2198,16 +2196,16 @@
               1.13542
             ]
           ],
-          "atr": 0.013089285714285739
+          "atr": 0.013436428571428603
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/HL · COMPRESSÃO"
       },
       "d1": {
         "bias": "BAIXISTA",
         "score": 0.0,
-        "ema20": 1.100655892850775,
-        "ema50": 1.1111955274059087,
-        "last": 1.09433,
+        "ema20": 1.100008664960225,
+        "ema50": 1.110515697726168,
+        "last": 1.09386,
         "ema_bias": "BAIXISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -2588,86 +2586,61 @@
               1.08816
             ]
           ],
-          "atr": 0.004866428571428589
+          "atr": 0.005300000000000019
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "levels": {
-        "PDH": 1.09578,
-        "PDL": 1.09288,
+        "PDH": 1.09573,
+        "PDL": 1.08802,
         "PWH": 1.10055,
         "PWL": 1.08816,
         "PMH": 1.1337,
         "PML": 1.11068,
         "EQH": 1.124935,
         "EQL": 1.11104,
-        "Asia High": 1.09273,
-        "Asia Low": 1.09045
+        "Asia High": 1.08975,
+        "Asia Low": 1.0887
       },
       "premium_discount": {
         "zone": "DESCONTO",
-        "position": 30.50847457627058,
+        "position": 11.864406779661776,
         "equilibrium": 1.094355,
         "inside_range": true,
         "expansion_pct": 0.0
       },
       "bsl": [
         "Asia High",
-        1.09273
+        1.08975
       ],
       "ssl": [
         "Asia Low",
-        1.09045
+        1.0887
       ],
       "latest_sweep": {
-        "level": "Asia High",
-        "type": "SWEEP BSL",
-        "datetime": "2026-11-30 00:30:00+00:00",
-        "price": 1.09273,
-        "high": 1.093,
-        "low": 1.09248,
-        "close": 1.09254,
-        "excess_abs": 0.00026999999999999247,
-        "rejection": "fechou de volta abaixo do nível"
+        "level": "Asia Low",
+        "type": "SWEEP SSL",
+        "datetime": "2026-12-01 00:30:00+00:00",
+        "price": 1.0887,
+        "high": 1.0889,
+        "low": 1.08833,
+        "close": 1.08885,
+        "excess_abs": 0.00036999999999998145,
+        "rejection": "fechou de volta acima do nível"
       },
       "killzone": {
-        "now_ny": "2026-11-29 21:42:09.626497-05:00",
+        "now_ny": "2026-11-30 23:12:51.152213-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -2717,6 +2690,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -2726,15 +2724,15 @@
         "consistency": 69.23076923076923,
         "recent_label": "CONTRA",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": true,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -2760,7 +2758,7 @@
         "quality": 70.0
       },
       "readiness": {
-        "score": 60.0,
+        "score": 52.0,
         "grade": "WAIT",
         "action": "🔴 NÃO FORÇAR ENTRADA",
         "checks": [
@@ -2802,9 +2800,9 @@
           },
           {
             "name": "Sweep coerente",
-            "ok": true,
+            "ok": false,
             "weight": 8.0,
-            "detail": "SWEEP BSL"
+            "detail": "SWEEP SSL"
           },
           {
             "name": "Killzone ativa",
@@ -2816,28 +2814,28 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
-        "hard_conflict": false
+        "hard_conflict": true
       },
       "readiness_grade": "WAIT",
-      "readiness_score": 60.0,
-      "event_risk": "ELEVADO",
+      "readiness_score": 52.0,
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.004865000000000008,
-        "today_range": 0.007409999999999917,
-        "used_pct": 152.3124357656712,
-        "state": "🔴 RANGE EXTREMO",
+        "adr": 0.005298571428571438,
+        "today_range": 0.006119999999999903,
+        "used_pct": 115.50283095173698,
+        "state": "🟠 DIA ESTICADO",
         "length": 14
       },
-      "adr_used_pct": 152.3124357656712,
+      "adr_used_pct": 115.50283095173698,
       "intraday_opens": {
         "available": true,
-        "current": 1.09194,
-        "day_open": 1.09452,
-        "week_open": 1.09818,
+        "current": 1.08963,
+        "day_open": 1.09243,
+        "week_open": 1.09243,
         "above_day_open": false,
         "above_week_open": false
       },
@@ -2845,9 +2843,9 @@
     },
     "USD/CAD": {
       "pair": "USD/CAD",
-      "updated_at": "2026-11-30T02:39:53.257373+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 1.42636,
+      "updated_at": "2026-12-01T04:10:35.574249+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 1.42607,
       "macro_direction": "🟢 COMPRA USD/CAD",
       "macro_score": 91.0,
       "quality": 91.0,
@@ -2855,9 +2853,9 @@
       "w1": {
         "bias": "ALTISTA",
         "score": 100.0,
-        "ema20": 1.4104045555977418,
-        "ema50": 1.3998264213418836,
-        "last": 1.42592,
+        "ema20": 1.4102788413120275,
+        "ema50": 1.3997746566360014,
+        "last": 1.4246,
         "ema_bias": "ALTISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -2902,18 +2900,18 @@
               1.39157
             ]
           ],
-          "atr": 0.015777142857142854
+          "atr": 0.015781428571428564
         },
         "reason": "preço acima da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para cima · estrutura HH/HL · TENDÊNCIA ALTISTA"
       },
       "d1": {
-        "bias": "ALTISTA",
-        "score": 80.0,
-        "ema20": 1.4249528019300985,
-        "ema50": 1.418186153689407,
-        "last": 1.42592,
+        "bias": "NEUTRO",
+        "score": 60.0,
+        "ema20": 1.42491920174628,
+        "ema50": 1.4184376845680928,
+        "last": 1.4246,
         "ema_bias": "NEUTRO",
-        "confirmation": "CONFIRMADA",
+        "confirmation": "NEUTRA",
         "structure": {
           "bias": "ALTISTA",
           "high_state": "HH",
@@ -3252,85 +3250,60 @@
               1.41901
             ]
           ],
-          "atr": 0.005403571428571429
+          "atr": 0.005391428571428587
         },
-        "reason": "preço acima da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para baixo · estrutura HH/HL · TENDÊNCIA ALTISTA"
+        "reason": "preço abaixo da EMA20 · EMA20 acima da EMA50 · EMA20 inclinando para baixo · estrutura HH/HL · TENDÊNCIA ALTISTA"
       },
       "levels": {
-        "PDH": 1.42663,
-        "PDL": 1.4242,
+        "PDH": 1.42669,
+        "PDL": 1.42437,
         "PWH": 1.43845,
         "PWL": 1.41901,
         "PMH": 1.43015,
         "PML": 1.39157,
         "EQH": 1.430175,
-        "Asia High": 1.4276,
-        "Asia Low": 1.42599
+        "Asia High": 1.42894,
+        "Asia Low": 1.42598
       },
       "premium_discount": {
         "zone": "DESCONTO",
-        "position": 37.80864197530867,
+        "position": 36.31687242798292,
         "equilibrium": 1.42873,
         "inside_range": true,
         "expansion_pct": 0.0
       },
       "bsl": [
         "PDH",
-        1.42663
+        1.42669
       ],
       "ssl": [
         "Asia Low",
-        1.42599
+        1.42598
       ],
       "latest_sweep": {
         "level": "PDH",
         "type": "SWEEP BSL",
-        "datetime": "2026-11-30 02:15:00+00:00",
-        "price": 1.42663,
-        "high": 1.42711,
-        "low": 1.42633,
-        "close": 1.42636,
-        "excess_abs": 0.00048000000000003595,
+        "datetime": "2026-12-01 03:15:00+00:00",
+        "price": 1.42669,
+        "high": 1.42677,
+        "low": 1.4263,
+        "close": 1.42639,
+        "excess_abs": 8.000000000008001e-05,
         "rejection": "fechou de volta abaixo do nível"
       },
       "killzone": {
-        "now_ny": "2026-11-29 21:42:10.714891-05:00",
+        "now_ny": "2026-11-30 23:12:53.080159-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -3380,6 +3353,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -3389,15 +3387,15 @@
         "consistency": 69.23076923076923,
         "recent_label": "CONTRA",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": true,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -3423,7 +3421,7 @@
         "quality": 91.0
       },
       "readiness": {
-        "score": 77.0,
+        "score": 69.0,
         "grade": "B",
         "action": "🟡 AGUARDAR MELHOR TIMING / CONFIRMAÇÃO",
         "checks": [
@@ -3447,9 +3445,9 @@
           },
           {
             "name": "D1 alinhado",
-            "ok": true,
+            "ok": false,
             "weight": 15.0,
-            "detail": "CONFIRMADA"
+            "detail": "NEUTRA"
           },
           {
             "name": "Estrutura W1+D1 limpa",
@@ -3479,38 +3477,38 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
-        "hard_conflict": false
+        "hard_conflict": true
       },
       "readiness_grade": "B",
-      "readiness_score": 77.0,
-      "event_risk": "ELEVADO",
+      "readiness_score": 69.0,
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.005403571428571429,
-        "today_range": 0.0042599999999999305,
-        "used_pct": 78.83674818241775,
+        "adr": 0.005391428571428587,
+        "today_range": 0.004029999999999978,
+        "used_pct": 74.74827768945354,
         "state": "🟡 RANGE MODERADO",
         "length": 14
       },
-      "adr_used_pct": 78.83674818241775,
+      "adr_used_pct": 74.74827768945354,
       "intraday_opens": {
         "available": true,
-        "current": 1.42636,
-        "day_open": 1.42602,
-        "week_open": 1.43296,
+        "current": 1.42607,
+        "day_open": 1.42534,
+        "week_open": 1.42534,
         "above_day_open": true,
-        "above_week_open": false
+        "above_week_open": true
       },
       "autopilot_v107": true
     },
     "GBP/USD": {
       "pair": "GBP/USD",
-      "updated_at": "2026-11-30T02:39:56.764083+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 1.30871,
+      "updated_at": "2026-12-01T04:10:38.964854+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 1.30591,
       "macro_direction": "🔴 VENDA GBP/USD",
       "macro_score": 78.0,
       "quality": 70.0,
@@ -3518,9 +3516,9 @@
       "w1": {
         "bias": "BAIXISTA",
         "score": 0.0,
-        "ema20": 1.3299676480420253,
-        "ema50": 1.3361754810144777,
-        "last": 1.31009,
+        "ema20": 1.3300057432801204,
+        "ema50": 1.3361911672889875,
+        "last": 1.31049,
         "ema_bias": "BAIXISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -3577,16 +3575,16 @@
               1.31382
             ]
           ],
-          "atr": 0.014711428571428533
+          "atr": 0.014772857142857112
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "d1": {
         "bias": "BAIXISTA",
         "score": 0.0,
-        "ema20": 1.3164223184980204,
-        "ema50": 1.3245834464543902,
-        "last": 1.31009,
+        "ema20": 1.3158573357839232,
+        "ema50": 1.3240307611451645,
+        "last": 1.31049,
         "ema_bias": "BAIXISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -3783,6 +3781,10 @@
             [
               "2026-11-23 00:00:00+00:00",
               1.31457
+            ],
+            [
+              "2026-11-27 00:00:00+00:00",
+              1.31365
             ]
           ],
           "lows": [
@@ -3975,85 +3977,60 @@
               1.30119
             ]
           ],
-          "atr": 0.005562142857142881
+          "atr": 0.005612857142857165
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "levels": {
-        "PDH": 1.31094,
-        "PDL": 1.30929,
+        "PDH": 1.31115,
+        "PDL": 1.30864,
         "PWH": 1.31457,
         "PWL": 1.30119,
         "PMH": 1.34344,
         "PML": 1.31382,
         "EQL": 1.320525,
-        "Asia High": 1.309,
-        "Asia Low": 1.30738
+        "Asia High": 1.30595,
+        "Asia Low": 1.30392
       },
       "premium_discount": {
-        "zone": "PRÊMIO",
-        "position": 56.20328849028401,
+        "zone": "DESCONTO",
+        "position": 35.27653213751759,
         "equilibrium": 1.30788,
         "inside_range": true,
         "expansion_pct": 0.0
       },
       "bsl": [
         "Asia High",
-        1.309
+        1.30595
       ],
       "ssl": [
         "Asia Low",
-        1.30738
+        1.30392
       ],
       "latest_sweep": {
-        "level": "Asia High",
-        "type": "SWEEP BSL",
-        "datetime": "2026-11-30 00:30:00+00:00",
-        "price": 1.309,
-        "high": 1.30928,
-        "low": 1.30872,
-        "close": 1.30874,
-        "excess_abs": 0.000280000000000058,
-        "rejection": "fechou de volta abaixo do nível"
+        "level": "Asia Low",
+        "type": "SWEEP SSL",
+        "datetime": "2026-12-01 00:00:00+00:00",
+        "price": 1.30392,
+        "high": 1.30427,
+        "low": 1.3039,
+        "close": 1.30425,
+        "excess_abs": 1.999999999990898e-05,
+        "rejection": "fechou de volta acima do nível"
       },
       "killzone": {
-        "now_ny": "2026-11-29 21:42:09.801024-05:00",
+        "now_ny": "2026-11-30 23:12:51.464182-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -4103,6 +4080,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -4112,15 +4114,15 @@
         "consistency": 69.23076923076923,
         "recent_label": "CONTRA",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": true,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -4146,9 +4148,9 @@
         "quality": 70.0
       },
       "readiness": {
-        "score": 77.0,
-        "grade": "B",
-        "action": "🟡 AGUARDAR MELHOR TIMING / CONFIRMAÇÃO",
+        "score": 62.0,
+        "grade": "WAIT",
+        "action": "🔴 NÃO FORÇAR ENTRADA",
         "checks": [
           {
             "name": "Macro forte",
@@ -4182,15 +4184,15 @@
           },
           {
             "name": "Localização eficiente",
-            "ok": true,
+            "ok": false,
             "weight": 10.0,
-            "detail": "PRÊMIO"
+            "detail": "DESCONTO"
           },
           {
             "name": "Sweep coerente",
-            "ok": true,
+            "ok": false,
             "weight": 8.0,
-            "detail": "SWEEP BSL"
+            "detail": "SWEEP SSL"
           },
           {
             "name": "Killzone ativa",
@@ -4202,28 +4204,28 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
-        "hard_conflict": false
+        "hard_conflict": true
       },
-      "readiness_grade": "B",
-      "readiness_score": 77.0,
-      "event_risk": "ELEVADO",
+      "readiness_grade": "WAIT",
+      "readiness_score": 62.0,
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.005562142857142881,
-        "today_range": 0.0038800000000001056,
-        "used_pct": 69.75728778733946,
-        "state": "🟡 RANGE MODERADO",
+        "adr": 0.005612857142857165,
+        "today_range": 0.007709999999999884,
+        "used_pct": 137.36319674217097,
+        "state": "🔴 RANGE EXTREMO",
         "length": 14
       },
-      "adr_used_pct": 69.75728778733946,
+      "adr_used_pct": 137.36319674217097,
       "intraday_opens": {
         "available": true,
-        "current": 1.30871,
-        "day_open": 1.3101,
-        "week_open": 1.311,
+        "current": 1.30591,
+        "day_open": 1.309,
+        "week_open": 1.309,
         "above_day_open": false,
         "above_week_open": false
       },
@@ -4231,9 +4233,9 @@
     },
     "AUD/USD": {
       "pair": "AUD/USD",
-      "updated_at": "2026-11-30T02:40:00.047139+00:00",
-      "candle_m15": "2026-11-30T02:15:00+00:00",
-      "price": 0.66395,
+      "updated_at": "2026-12-01T04:10:42.028404+00:00",
+      "candle_m15": "2026-12-01T03:45:00+00:00",
+      "price": 0.66389,
       "macro_direction": "⚪ AGUARDAR",
       "macro_score": 57.0,
       "quality": 91.0,
@@ -4241,9 +4243,9 @@
       "w1": {
         "bias": "BAIXISTA",
         "score": 20.0,
-        "ema20": 0.6907821514002941,
-        "ema50": 0.6931263418649953,
-        "last": 0.66496,
+        "ema20": 0.6908231037812465,
+        "ema50": 0.6931432046100934,
+        "last": 0.66539,
         "ema_bias": "BAIXISTA",
         "confirmation": "PARCIAL · MÉDIAS SEM ESTRUTURA LIMPA",
         "structure": {
@@ -4292,16 +4294,16 @@
               0.68956
             ]
           ],
-          "atr": 0.011321428571428553
+          "atr": 0.011374999999999984
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/HL · COMPRESSÃO"
       },
       "d1": {
         "bias": "BAIXISTA",
         "score": 0.0,
-        "ema20": 0.6714439942170483,
-        "ema50": 0.6834177079877332,
-        "last": 0.66496,
+        "ema20": 0.6708674233392341,
+        "ema50": 0.6827107335833162,
+        "last": 0.66539,
         "ema_bias": "BAIXISTA",
         "confirmation": "CONFIRMADA",
         "structure": {
@@ -4490,6 +4492,10 @@
             [
               "2026-11-10 00:00:00+00:00",
               0.69314
+            ],
+            [
+              "2026-11-27 00:00:00+00:00",
+              0.66808
             ]
           ],
           "lows": [
@@ -4694,86 +4700,51 @@
               0.65584
             ]
           ],
-          "atr": 0.004622142857142837
+          "atr": 0.004617857142857118
         },
         "reason": "preço abaixo da EMA20 · EMA20 abaixo da EMA50 · EMA20 inclinando para baixo · estrutura LH/LL · TENDÊNCIA BAIXISTA"
       },
       "levels": {
-        "PDH": 0.6658,
-        "PDL": 0.66412,
+        "PDH": 0.66655,
+        "PDL": 0.66417,
         "PWH": 0.66808,
         "PWL": 0.65584,
         "PMH": 0.70678,
         "PML": 0.68956,
         "EQH": 0.702545,
         "EQL": 0.700715,
-        "Asia High": 0.66422,
-        "Asia Low": 0.66274
+        "Asia High": 0.6639,
+        "Asia Low": 0.6609
       },
       "premium_discount": {
         "zone": "PRÊMIO",
-        "position": 66.25816993464088,
+        "position": 65.76797385620901,
         "equilibrium": 0.66196,
         "inside_range": true,
         "expansion_pct": 0.0
       },
       "bsl": [
         "Asia High",
-        0.66422
+        0.6639
       ],
       "ssl": [
         "Asia Low",
-        0.66274
+        0.6609
       ],
-      "latest_sweep": {
-        "level": "PDL",
-        "type": "SWEEP SSL",
-        "datetime": "2026-11-30 00:45:00+00:00",
-        "price": 0.66412,
-        "high": 0.66421,
-        "low": 0.6635,
-        "close": 0.6642,
-        "excess_abs": 0.0006200000000000649,
-        "rejection": "fechou de volta acima do nível"
-      },
+      "latest_sweep": null,
       "killzone": {
-        "now_ny": "2026-11-29 21:42:09.975865-05:00",
+        "now_ny": "2026-11-30 23:12:51.778515-05:00",
         "active": {
           "name": "Asian Range",
-          "start": "2026-11-29 20:00:00-05:00",
-          "end": "2026-11-30 00:00:00-05:00"
+          "start": "2026-11-30 20:00:00-05:00",
+          "end": "2026-12-01 00:00:00-05:00"
         },
         "next": {
           "name": "London Killzone",
-          "start": "2026-11-30 02:00:00-05:00",
-          "end": "2026-11-30 05:00:00-05:00"
+          "start": "2026-12-01 02:00:00-05:00",
+          "end": "2026-12-01 05:00:00-05:00"
         },
         "windows": [
-          {
-            "name": "London Killzone",
-            "start": "2026-11-28 02:00:00-05:00",
-            "end": "2026-11-28 05:00:00-05:00"
-          },
-          {
-            "name": "New York AM",
-            "start": "2026-11-28 07:00:00-05:00",
-            "end": "2026-11-28 10:00:00-05:00"
-          },
-          {
-            "name": "London Close",
-            "start": "2026-11-28 10:00:00-05:00",
-            "end": "2026-11-28 12:00:00-05:00"
-          },
-          {
-            "name": "New York PM",
-            "start": "2026-11-28 13:30:00-05:00",
-            "end": "2026-11-28 16:00:00-05:00"
-          },
-          {
-            "name": "Asian Range",
-            "start": "2026-11-28 20:00:00-05:00",
-            "end": "2026-11-29 00:00:00-05:00"
-          },
           {
             "name": "London Killzone",
             "start": "2026-11-29 02:00:00-05:00",
@@ -4823,6 +4794,31 @@
             "name": "Asian Range",
             "start": "2026-11-30 20:00:00-05:00",
             "end": "2026-12-01 00:00:00-05:00"
+          },
+          {
+            "name": "London Killzone",
+            "start": "2026-12-01 02:00:00-05:00",
+            "end": "2026-12-01 05:00:00-05:00"
+          },
+          {
+            "name": "New York AM",
+            "start": "2026-12-01 07:00:00-05:00",
+            "end": "2026-12-01 10:00:00-05:00"
+          },
+          {
+            "name": "London Close",
+            "start": "2026-12-01 10:00:00-05:00",
+            "end": "2026-12-01 12:00:00-05:00"
+          },
+          {
+            "name": "New York PM",
+            "start": "2026-12-01 13:30:00-05:00",
+            "end": "2026-12-01 16:00:00-05:00"
+          },
+          {
+            "name": "Asian Range",
+            "start": "2026-12-01 20:00:00-05:00",
+            "end": "2026-12-02 00:00:00-05:00"
           }
         ]
       },
@@ -4832,15 +4828,15 @@
         "consistency": 50.0,
         "recent_label": "NEUTRO / SEM DADO",
         "event_risk": {
-          "level": "ELEVADO",
-          "score": 0.55,
-          "text": "ISM Industrial é amanhã; reduzir agressividade e evitar carregar risco sem plano."
+          "level": "ALTO",
+          "score": 0.2,
+          "text": "ISM Industrial é hoje; conferir o horário antes de nova entrada."
         },
         "components": [
           {
             "name": "Regime macro USD",
             "ok": null,
-            "detail": "USD 65/100",
+            "detail": "USD 67/100",
             "weight": 25.0
           },
           {
@@ -4910,7 +4906,7 @@
             "name": "Sweep coerente",
             "ok": null,
             "weight": 8.0,
-            "detail": "SWEEP SSL"
+            "detail": "Sem sweep recente"
           },
           {
             "name": "Killzone ativa",
@@ -4922,33 +4918,33 @@
             "name": "Risco de evento",
             "ok": false,
             "weight": 5.0,
-            "detail": "ELEVADO"
+            "detail": "ALTO"
           }
         ],
         "hard_conflict": true
       },
       "readiness_grade": "B",
       "readiness_score": 69.0,
-      "event_risk": "ELEVADO",
+      "event_risk": "ALTO",
       "adr": {
         "available": true,
-        "adr": 0.004622142857142837,
-        "today_range": 0.0040599999999999525,
-        "used_pct": 87.83804666975674,
-        "state": "🟡 RANGE MODERADO",
+        "adr": 0.004617857142857118,
+        "today_range": 0.00499000000000005,
+        "used_pct": 108.05877803557784,
+        "state": "🟠 DIA ESTICADO",
         "length": 14
       },
-      "adr_used_pct": 87.83804666975674,
+      "adr_used_pct": 108.05877803557784,
       "intraday_opens": {
         "available": true,
-        "current": 0.66395,
-        "day_open": 0.66513,
-        "week_open": 0.6638,
+        "current": 0.66389,
+        "day_open": 0.66421,
+        "week_open": 0.66421,
         "above_day_open": false,
-        "above_week_open": true
+        "above_week_open": false
       },
       "autopilot_v107": true
     }
   },
-  "autopilot_updated_at": "2026-11-30T13:23:36.744500+00:00"
+  "autopilot_updated_at": "2026-12-01T04:12:53.384144+00:00"
 }
