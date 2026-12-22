@@ -1,6 +1,6 @@
 {
   "version": "V10.7_FAST_BOOT_1",
-  "generated_at": "2026-12-22T00:24:43.375276+00:00",
+  "generated_at": "2026-12-22T06:59:51.114442+00:00",
   "app_version": "11.0.8 — STRENGTH ATTRIBUTION + AUDIT INTEGRITY · MOTOR BASE V9.3.9.2",
   "core_evidence": [
     {
@@ -19,7 +19,7 @@
       "Score final": 94.0,
       "Qualidade": 91.0,
       "Confluência": "ALTA",
-      "Dif. macro": -27.5,
+      "Dif. macro": -26.2,
       "Índice ranking": 92.7
     },
     {
@@ -37,7 +37,7 @@
       "Score final": 89.0,
       "Qualidade": 91.0,
       "Confluência": "ALTA",
-      "Dif. macro": 26.6,
+      "Dif. macro": 26.8,
       "Índice ranking": 89.9
     },
     {
@@ -46,7 +46,7 @@
       "Score final": 84.0,
       "Qualidade": 91.0,
       "Confluência": "ALTA",
-      "Dif. macro": 31.8,
+      "Dif. macro": 31.6,
       "Índice ranking": 87.1
     },
     {
@@ -55,7 +55,7 @@
       "Score final": 92.0,
       "Qualidade": 70.0,
       "Confluência": "MODERADA",
-      "Dif. macro": -24.6,
+      "Dif. macro": -23.0,
       "Índice ranking": 83.2
     },
     {
@@ -73,7 +73,7 @@
       "Score final": 50.0,
       "Qualidade": 91.0,
       "Confluência": "BAIXA",
-      "Dif. macro": -19.9,
+      "Dif. macro": -21.5,
       "Índice ranking": 66.6
     }
   ],
@@ -307,7 +307,7 @@
         "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
         "Trump has renewed pressure on Warsh, urging the Federal Reserve to cut interest rates by 300 basis points and boldly claiming that the U.S. could reap $20 trillion in economic benefits over ten years. - Moomoo",
         "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
-        "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+        "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
         "Is the Federal Reserve's room for rate hikes nearly exhausted? Institutions forecast - Moomoo"
       ],
@@ -403,8 +403,8 @@
           "explicacao": "Sinal mais restritivo: juros altos por mais tempo tendem a apoiar o dólar."
         },
         {
-          "titulo": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
-          "corpo": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+          "titulo": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+          "corpo": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
           "fonte": "Morningstar",
           "relevancia_pontos": 6,
           "relevancia": "Alta",
@@ -439,14 +439,14 @@
         "juros": 3.88,
         "inflacao": 3.73251,
         "pib": 2.2902,
-        "sentimento": 50.0,
+        "sentimento": 42.85714285714286,
         "fonte": "FRED + transformação anual"
       },
       "EUR": {
         "juros": 2.5,
         "inflacao": 3.63401,
         "pib": 1.7661,
-        "sentimento": 60.0,
+        "sentimento": 71.42857142857143,
         "fonte": "FRED + transformação anual"
       },
       "GBP": {
@@ -474,45 +474,80 @@
         "juros": 2.63,
         "inflacao": 2.3,
         "pib": 1.62255,
-        "sentimento": 50.0,
+        "sentimento": 53.84615384615385,
         "fonte": "FRED + transformação anual + fallback parcial"
       },
       "AUD": {
         "juros": 4.93,
         "inflacao": 2.7,
         "pib": 1.90921,
-        "sentimento": 80.0,
+        "sentimento": 71.42857142857143,
         "fonte": "FRED + transformação anual + fallback parcial"
       },
       "NZD": {
         "juros": 3.19,
         "inflacao": 2.5,
         "pib": 1.6,
-        "sentimento": 75.0,
+        "sentimento": 83.33333333333333,
         "fonte": "FRED + transformação anual + fallback parcial"
       },
       "BRL": {
         "juros": 13.75,
         "inflacao": 4.82,
         "pib": 2.4,
-        "sentimento": 40.0,
+        "sentimento": 66.66666666666666,
         "fonte": "BCB + validação + fallback parcial"
       }
     },
     "ranking": [
       {
+        "Código": "BRL",
+        "juros": 13.8,
+        "inflacao": 4.8,
+        "pib": 2.4,
+        "sentimento": 66.7,
+        "fonte": "BCB + validação + fallback parcial",
+        "Moeda": "Real Brasileiro",
+        "juros_reais": 8.9,
+        "n_juros": 100.0,
+        "n_inflacao": 100.0,
+        "n_pib": 81.6095922659217,
+        "n_sentimento": 41.66666666666664,
+        "n_emprego": 50.0,
+        "n_atividade": 50.0,
+        "Pontuação_Macro": 71.4,
+        "Influência_Fed": -4.5,
+        "Pontuação_Final": 66.9,
+        "strength_attribution": {
+          "factors": {
+            "Juros / Treasury": 20.0,
+            "Inflação": 15.0,
+            "PIB": 12.241438839888255,
+            "Emprego": 10.0,
+            "Atividade": 10.0,
+            "Sentimento": 4.166666666666664
+          },
+          "fed": -4.52938775510204,
+          "other": {
+            "Limite da escala 0–100": -1.4210854715202004e-14
+          },
+          "unrounded_final": 66.87871775145287
+        },
+        "Posição": 1
+      },
+      {
         "Código": "USD",
         "juros": 3.9,
         "inflacao": 3.7,
         "pib": 2.3,
-        "sentimento": 50.0,
+        "sentimento": 42.9,
         "fonte": "FRED + transformação anual",
         "Moeda": "Dólar Americano",
         "juros_reais": 0.1,
         "n_juros": 66.55199999999999,
         "n_inflacao": 67.29509,
         "n_pib": 74.71672054992308,
-        "n_sentimento": 16.666666666666664,
+        "n_sentimento": 0.0,
         "n_emprego": 43.55,
         "n_atividade": 73.0,
         "Pontuação_Macro": 62.0,
@@ -533,41 +568,6 @@
             "Limite da escala 0–100": 0.0
           },
           "unrounded_final": 63.8192577510204
-        },
-        "Posição": 1
-      },
-      {
-        "Código": "BRL",
-        "juros": 13.8,
-        "inflacao": 4.8,
-        "pib": 2.4,
-        "sentimento": 40.0,
-        "fonte": "BCB + validação + fallback parcial",
-        "Moeda": "Real Brasileiro",
-        "juros_reais": 8.9,
-        "n_juros": 100.0,
-        "n_inflacao": 100.0,
-        "n_pib": 81.6095922659217,
-        "n_sentimento": 0.0,
-        "n_emprego": 50.0,
-        "n_atividade": 50.0,
-        "Pontuação_Macro": 67.2,
-        "Influência_Fed": -4.5,
-        "Pontuação_Final": 62.7,
-        "strength_attribution": {
-          "factors": {
-            "Juros / Treasury": 20.0,
-            "Inflação": 15.0,
-            "PIB": 12.241438839888255,
-            "Emprego": 10.0,
-            "Atividade": 10.0,
-            "Sentimento": 0.0
-          },
-          "fed": -4.52938775510204,
-          "other": {
-            "Limite da escala 0–100": -1.4210854715202004e-14
-          },
-          "unrounded_final": 62.712051084786204
         },
         "Posição": 2
       },
@@ -611,19 +611,19 @@
         "juros": 4.9,
         "inflacao": 2.7,
         "pib": 1.9,
-        "sentimento": 80.0,
+        "sentimento": 71.4,
         "fonte": "FRED + transformação anual + fallback parcial",
         "Moeda": "Dólar Australiano",
         "juros_reais": 2.2,
         "n_juros": 34.15233415233415,
         "n_inflacao": 41.4364640883978,
         "n_pib": 50.79946012115886,
-        "n_sentimento": 66.66666666666666,
+        "n_sentimento": 50.0,
         "n_emprego": 50.0,
         "n_atividade": 50.0,
-        "Pontuação_Macro": 47.3,
+        "Pontuação_Macro": 45.7,
         "Influência_Fed": -3.4,
-        "Pontuação_Final": 43.9,
+        "Pontuação_Final": 42.3,
         "strength_attribution": {
           "factors": {
             "Juros / Treasury": 6.83046683046683,
@@ -631,13 +631,13 @@
             "PIB": 7.619919018173828,
             "Emprego": 10.0,
             "Atividade": 10.0,
-            "Sentimento": 6.666666666666666
+            "Sentimento": 5.0
           },
           "fed": -3.39704081632653,
           "other": {
             "Limite da escala 0–100": 0.0
           },
-          "unrounded_final": 43.93548131224046
+          "unrounded_final": 42.2688146455738
         },
         "Posição": 4
       },
@@ -681,19 +681,19 @@
         "juros": 2.5,
         "inflacao": 3.6,
         "pib": 1.8,
-        "sentimento": 60.0,
+        "sentimento": 71.4,
         "fonte": "FRED + transformação anual",
         "Moeda": "Euro",
         "juros_reais": -1.1,
         "n_juros": 1.09081081081081,
         "n_inflacao": 67.23784530386739,
         "n_pib": 41.815499544869574,
-        "n_sentimento": 33.33333333333333,
+        "n_sentimento": 50.0,
         "n_emprego": 50.0,
         "n_atividade": 50.0,
-        "Pontuação_Macro": 39.9,
+        "Pontuação_Macro": 41.6,
         "Influência_Fed": -0.8,
-        "Pontuação_Final": 39.2,
+        "Pontuação_Final": 40.8,
         "strength_attribution": {
           "factors": {
             "Juros / Treasury": 0.21816216216216203,
@@ -701,15 +701,50 @@
             "PIB": 6.272324931730436,
             "Emprego": 10.0,
             "Atividade": 10.0,
-            "Sentimento": 3.333333333333333
+            "Sentimento": 5.0
           },
           "fed": -0.7548979591836734,
           "other": {
             "Limite da escala 0–100": 7.105427357601002e-15
           },
-          "unrounded_final": 39.15459926362237
+          "unrounded_final": 40.82126593028904
         },
         "Posição": 6
+      },
+      {
+        "Código": "NZD",
+        "juros": 3.2,
+        "inflacao": 2.5,
+        "pib": 1.6,
+        "sentimento": 83.3,
+        "fonte": "FRED + transformação anual + fallback parcial",
+        "Moeda": "Dólar Neozelandês",
+        "juros_reais": 0.7,
+        "n_juros": 19.01719901719902,
+        "n_inflacao": 35.91160220994475,
+        "n_pib": 31.388304717662198,
+        "n_sentimento": 70.83333333333333,
+        "n_emprego": 50.0,
+        "n_atividade": 50.0,
+        "Pontuação_Macro": 41.0,
+        "Influência_Fed": -3.4,
+        "Pontuação_Final": 37.6,
+        "strength_attribution": {
+          "factors": {
+            "Juros / Treasury": 3.803439803439804,
+            "Inflação": 5.386740331491713,
+            "PIB": 4.708245707649329,
+            "Emprego": 10.0,
+            "Atividade": 10.0,
+            "Sentimento": 7.083333333333333
+          },
+          "fed": -3.39704081632653,
+          "other": {
+            "Limite da escala 0–100": 7.105427357601002e-15
+          },
+          "unrounded_final": 37.584718359587654
+        },
+        "Posição": 7
       },
       {
         "Código": "JPY",
@@ -723,12 +758,12 @@
         "n_juros": 2.9277641277641284,
         "n_inflacao": 44.1988950276243,
         "n_pib": 3.5236510876047595,
-        "n_sentimento": 75.30864197530866,
+        "n_sentimento": 74.07407407407408,
         "n_emprego": 50.0,
         "n_atividade": 50.0,
-        "Pontuação_Macro": 35.3,
+        "Pontuação_Macro": 35.2,
         "Influência_Fed": 1.9,
-        "Pontuação_Final": 37.2,
+        "Pontuação_Final": 37.0,
         "strength_attribution": {
           "factors": {
             "Juros / Treasury": 0.5855528255528257,
@@ -736,48 +771,13 @@
             "PIB": 0.5285476631407139,
             "Emprego": 10.0,
             "Atividade": 10.0,
-            "Sentimento": 7.5308641975308666
+            "Sentimento": 7.407407407407408
           },
           "fed": 1.8872448979591834,
           "other": {
-            "Limite da escala 0–100": 0.0
+            "Limite da escala 0–100": -7.105427357601002e-15
           },
-          "unrounded_final": 37.162043838327236
-        },
-        "Posição": 7
-      },
-      {
-        "Código": "NZD",
-        "juros": 3.2,
-        "inflacao": 2.5,
-        "pib": 1.6,
-        "sentimento": 75.0,
-        "fonte": "FRED + transformação anual + fallback parcial",
-        "Moeda": "Dólar Neozelandês",
-        "juros_reais": 0.7,
-        "n_juros": 19.01719901719902,
-        "n_inflacao": 35.91160220994475,
-        "n_pib": 31.388304717662198,
-        "n_sentimento": 58.333333333333336,
-        "n_emprego": 50.0,
-        "n_atividade": 50.0,
-        "Pontuação_Macro": 39.7,
-        "Influência_Fed": -3.4,
-        "Pontuação_Final": 36.3,
-        "strength_attribution": {
-          "factors": {
-            "Juros / Treasury": 3.803439803439804,
-            "Inflação": 5.386740331491713,
-            "PIB": 4.708245707649329,
-            "Emprego": 10.0,
-            "Atividade": 10.0,
-            "Sentimento": 5.833333333333334
-          },
-          "fed": -3.39704081632653,
-          "other": {
-            "Limite da escala 0–100": 7.105427357601002e-15
-          },
-          "unrounded_final": 36.334718359587654
+          "unrounded_final": 37.03858704820377
         },
         "Posição": 8
       },
@@ -786,19 +786,19 @@
         "juros": 2.6,
         "inflacao": 2.3,
         "pib": 1.6,
-        "sentimento": 50.0,
+        "sentimento": 53.8,
         "fonte": "FRED + transformação anual + fallback parcial",
         "Moeda": "Dólar Canadense",
         "juros_reais": 0.3,
         "n_juros": 15.47911547911548,
         "n_inflacao": 30.38674033149171,
         "n_pib": 32.803917260428754,
-        "n_sentimento": 16.666666666666664,
+        "n_sentimento": 19.230769230769226,
         "n_emprego": 50.0,
         "n_atividade": 50.0,
-        "Pontuação_Macro": 34.2,
+        "Pontuação_Macro": 34.5,
         "Influência_Fed": -2.3,
-        "Pontuação_Final": 32.0,
+        "Pontuação_Final": 32.2,
         "strength_attribution": {
           "factors": {
             "Juros / Treasury": 3.0958230958230963,
@@ -806,13 +806,13 @@
             "PIB": 4.920587589064313,
             "Emprego": 10.0,
             "Atividade": 10.0,
-            "Sentimento": 1.6666666666666665
+            "Sentimento": 1.9230769230769227
           },
           "fed": -2.26469387755102,
           "other": {
             "Limite da escala 0–100": -7.105427357601002e-15
           },
-          "unrounded_final": 31.976394523726807
+          "unrounded_final": 32.232804780137066
         },
         "Posição": 9
       }
