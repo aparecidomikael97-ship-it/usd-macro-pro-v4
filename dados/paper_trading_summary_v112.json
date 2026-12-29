@@ -25,7 +25,7 @@
   "setup_attribution_inferred": false,
   "last_cycle": {
     "version": "V11.2_PAPER_TRADING",
-    "ran_at": "2026-12-29T11:39:14.567742+00:00",
+    "ran_at": "2026-12-29T19:54:23.568129+00:00",
     "pending_created": 0,
     "pending_cancelled_by_gain_lock": 0,
     "entries_opened": 0,
@@ -38,26 +38,26 @@
       "NZD/USD": {
         "side": "SELL",
         "passed": false,
-        "state": "🔴 BLOQUEADO",
-        "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "Técnica desatualizada (481 min)"
-        ],
+        "state": "⚪ EM OBSERVAÇÃO",
+        "hard_blocks": [],
         "soft_blocks": [
-          "Gate ainda não liberou execução"
+          "Gate ainda não liberou execução",
+          "ADR14 em 111%: evitar perseguir preço",
+          "ICT incompleto (40/100)",
+          "Fluxo institucional incompleto (51/100)",
+          "M15 ainda não confirmou gatilho"
         ],
         "daily_gain_lock": false
       },
       "USD/CHF": {
         "side": "BUY",
         "passed": false,
-        "state": "🔴 BLOQUEADO",
-        "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "Técnica desatualizada (482 min)"
-        ],
+        "state": "⚪ EM OBSERVAÇÃO",
+        "hard_blocks": [],
         "soft_blocks": [
-          "ICT incompleto (60/100)",
+          "Gate ainda não liberou execução",
+          "ADR14 em 96%: evitar perseguir preço",
+          "ICT incompleto (40/100)",
           "Fluxo institucional incompleto (68/100)"
         ],
         "daily_gain_lock": false
@@ -65,16 +65,12 @@
       "USD/JPY": {
         "side": "BUY",
         "passed": false,
-        "state": "🔴 BLOQUEADO",
-        "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "Técnica desatualizada (482 min)",
-          "ADR14 muito esticado (116%)"
-        ],
+        "state": "🟡 DIREÇÃO CONFIRMADA — AGUARDAR EXECUÇÃO",
+        "hard_blocks": [],
         "soft_blocks": [
-          "ADR14 em 116%: evitar perseguir preço",
           "ICT incompleto (40/100)",
-          "Fluxo institucional incompleto (66/100)"
+          "Fluxo institucional incompleto (55/100)",
+          "M15 ainda não confirmou gatilho"
         ],
         "daily_gain_lock": false
       },
@@ -83,28 +79,27 @@
         "passed": false,
         "state": "🔴 BLOQUEADO",
         "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "H4 está contra o viés",
-          "Técnica desatualizada (482 min)"
+          "ADR14 muito esticado (128%)"
         ],
         "soft_blocks": [
+          "Gate ainda não liberou execução",
+          "ADR14 em 128%: evitar perseguir preço",
           "ICT incompleto (40/100)",
-          "Fluxo institucional incompleto (68/100)"
+          "Fluxo institucional incompleto (55/100)",
+          "M15 ainda não confirmou gatilho"
         ],
         "daily_gain_lock": false
       },
       "EUR/USD": {
         "side": "SELL",
         "passed": false,
-        "state": "🔴 BLOQUEADO",
-        "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "Técnica desatualizada (482 min)"
-        ],
+        "state": "🟡 DIREÇÃO CONFIRMADA — AGUARDAR EXECUÇÃO",
+        "hard_blocks": [],
         "soft_blocks": [
           "Gate ainda não liberou execução",
-          "ICT incompleto (58/100)",
-          "M15 ainda não confirmou gatilho"
+          "ADR14 em 115%: evitar perseguir preço",
+          "ICT incompleto (40/100)",
+          "Fluxo institucional incompleto (70/100)"
         ],
         "daily_gain_lock": false
       },
@@ -113,14 +108,13 @@
         "passed": false,
         "state": "🔴 BLOQUEADO",
         "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "H1 está contra o viés",
-          "Técnica desatualizada (482 min)"
+          "ADR14 muito esticado (140%)"
         ],
         "soft_blocks": [
           "Gate ainda não liberou execução",
-          "ICT incompleto (65/100)",
-          "M15 ainda não confirmou gatilho"
+          "ADR14 em 140%: evitar perseguir preço",
+          "ICT incompleto (40/100)",
+          "Fluxo institucional incompleto (59/100)"
         ],
         "daily_gain_lock": false
       },
@@ -128,13 +122,9 @@
         "side": "WAIT",
         "passed": false,
         "state": "⚪ AGUARDAR DIREÇÃO",
-        "hard_blocks": [
-          "Dados técnicos insuficientes (0/100)",
-          "Técnica desatualizada (482 min)",
-          "ADR14 muito esticado (122%)"
-        ],
+        "hard_blocks": [],
         "soft_blocks": [
-          "ADR14 em 122%: evitar perseguir preço",
+          "ADR14 em 98%: evitar perseguir preço",
           "ICT incompleto (0/100)",
           "Fluxo institucional incompleto (0/100)",
           "M15 ainda não confirmou gatilho"
